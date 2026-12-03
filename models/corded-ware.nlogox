@@ -1322,6 +1322,10 @@ The plots:
 
 The 3D tab (Logos only) draws the basin as terrain. Its height is the pasture: the river meadow stands highest and the dry uplands lowest. This is an invented basin, not real ground. The ground is colored by kind (pasture, cemetery, or abandoned house site), and the poorer pasture is paler. Each house is a household, colored by its family line. The title shows the year (BCE) and the number of households, and the sentences under it say what the picture is. The alliance lines and the people are not drawn in 3D.
 
+![The 3D tab at 2600 BCE: the basin as terrain on a tilt, with the houses standing, a legend at the upper left, pale uplands, greener river meadow, dark abandoned house sites, and houses colored by family line.](file:info/3d-view.png)
+
+*The 3D tab in the Logos app at 2600 BCE (year 300), `seed` 1: the basin as terrain on a tilt, with the houses standing. Rendered by Logos modeling software.*
+
 The 3D tab is set up by comment lines at the top of the code. NetLogo 7.0.4 reads them as ordinary comments, and they change no number.
 
 ## What was found
@@ -1384,6 +1388,8 @@ Some of the model's checks failed. Those failures are part of what it shows:
 
 ## Extending the model
 
+<sup>This model can be extended in several ways; three directions are listed below.</sup>
+
 - Moravia, as a second region with its own phases.
 
 - Real terrain around the cemeteries instead of the abstract basin.
@@ -1393,6 +1399,10 @@ Some of the model's checks failed. Those failures are part of what it shows:
 ## How to cite
 
 Tuoti, T. (2026). *Corded Ware Households, Graves and Patrilines* (version 1.0.0) [NetLogo model]. GitHub: https://github.com/well-noted/corded-ware-abm.
+
+Please also cite the paper the model is built on:
+
+Nørtoft, M. and Rohrlach, A.B. (2026). Cooperation and Competition: Changes in Wealth, Power, and Patrilines in the Czech Corded Ware Culture. *Journal of Neolithic Archaeology* 28: 215-263. doi:10.12766/jna.2026.7
 
 ## Credits and references
 
