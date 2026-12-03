@@ -6,17 +6,17 @@ Version v1.0.0 · GPL v3 or later · Thomas Tuoti
 
 ![The basin at 2475 BCE under each mechanism (takeover, out-migration, drift), seed 1, every other setting at its default. Orange, yellow, and pink houses are early lines; blue is R1a-M417. Rendered by NetLogo 7.0.4.](info/three-endings.png)
 
-*The basin at 2475 BCE under each mechanism (`narrowing-mechanism` `takeover`, `out-migration`, `drift`), `seed` 1, every other setting at its default. Rendered by NetLogo 7.0.4.*
+<sup>*The basin at 2475 BCE under each mechanism (`narrowing-mechanism` `takeover`, `out-migration`, `drift`), `seed` 1, every other setting at its default. Rendered by NetLogo 7.0.4.*</sup>
 
 ![Three schematic Corded Ware burials seen from above: an adult woman, an adult man, and a young girl.](info/burials-schematic.png)
 
-*Three schematic burials seen from above. The body positions follow the sources; the finds are typical examples and their places are not from any real grave. An illustration made for this model with Gemini (Google), generated 26 November 2026.*
+<sup>*Three schematic burials seen from above. The body positions follow the sources; the finds are typical examples and their places are not from any real grave. An illustration made for this model with Gemini (Google), generated 26 November 2026.*</sup>
 
 ![R1a-M417's share of men at 2475 BCE (left) and adult grave wealth by phase (right), 20 runs of each mechanism.](info/claims-chart.png)
 
-*20 runs of each mechanism at the default settings, `seed` 1 to 20. Drawn with matplotlib from the claim runs (NetLogo 7.0.4).*
+<sup>*20 runs of each mechanism at the default settings, `seed` 1 to 20. Drawn with matplotlib from the claim runs (NetLogo 7.0.4).*</sup>
 
-A [takeover run](info/takeover.gif) (`seed` 1, a frame every ten years, 2900 to 2300 BCE, rendered by NetLogo 7.0.4) is also in the `info/` folder; it is a 4 MB GIF.
+<sup>*A [takeover run](info/takeover.gif) (`seed` 1, a frame every ten years, 2900 to 2300 BCE, rendered by NetLogo 7.0.4) is also in the `info/` folder; it is a 4 MB GIF.*</sup>
 
 ## What it is
 
@@ -74,6 +74,22 @@ The model reads its tables from the `data/` folder next to the model file.
 | `analysis/data/claim-runs.csv` | The model's own claim runs, seeds 1 to 20 | GPL v3 or later |
 
 Third-party data keep their own licenses. The other sources are Papac, L. et al. (2021), *Science Advances* 7: eabi6941 ([doi:10.1126/sciadv.abi6941](https://doi.org/10.1126/sciadv.abi6941)); Nørtoft, M. (2022), *Journal of Computer Applications in Archaeology* 5: 123-139 ([doi:10.5334/jcaa.86](https://doi.org/10.5334/jcaa.86)); and Olalde, I. et al. (2026), *Nature* 652: 938-946 ([doi:10.1038/s41586-026-10111-8](https://doi.org/10.1038/s41586-026-10111-8)). The full list is in the Info.
+
+## References
+
+### Sources for the model
+
+- Nørtoft, M. and Rohrlach, A.B. (2026). Cooperation and Competition: Changes in Wealth, Power, and Patrilines in the Czech Corded Ware Culture. *Journal of Neolithic Archaeology* 28: 215-263. [doi:10.12766/jna.2026.7](https://doi.org/10.12766/jna.2026.7)
+- Papac, L. et al. (2021). Dynamic changes in genomic and social structures in third millennium BCE central Europe. *Science Advances* 7: eabi6941. [doi:10.1126/sciadv.abi6941](https://doi.org/10.1126/sciadv.abi6941)
+- Olalde, I. et al. (2026). Lasting Lower Rhine-Meuse forager ancestry shaped Bell Beaker expansion. *Nature* 652: 938-946. [doi:10.1038/s41586-026-10111-8](https://doi.org/10.1038/s41586-026-10111-8)
+- Nørtoft, M. (2022). A new framework for quantifying prehistoric grave wealth. *Journal of Computer Applications in Archaeology* 5: 123-139. [doi:10.5334/jcaa.86](https://doi.org/10.5334/jcaa.86)
+- Nørtoft, M. (2024). *Ranks to Riches, Bust to Posh: Modelling Wealth and Inequality in the Czech Corded Ware culture.* PhD thesis, Saxo Institute, University of Copenhagen.
+- Nørtoft, M. (2025). QuantWealth.eu: an online app for easy quantitative wealth and inequality studies. SocArXiv. [doi:10.31235/osf.io/wzcqy_v1](https://doi.org/10.31235/osf.io/wzcqy_v1)
+
+### Software
+
+- NetLogo 7.0.4. Wilensky, U. (1999). NetLogo. Center for Connected Learning and Computer-Based Modeling, Northwestern University. [https://ccl.northwestern.edu/netlogo/](https://ccl.northwestern.edu/netlogo/)
+- Logos modeling software, for renderings: [https://github.com/well-noted/Logos](https://github.com/well-noted/Logos)
 
 ## Cite this model
 
