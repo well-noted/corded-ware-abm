@@ -73,7 +73,15 @@ The model reads its tables from the `data/` folder next to the model file.
 | `data/qw-fixture-*.csv` | A made-up test table | CC0 1.0 |
 | `analysis/data/claim-runs.csv` | The model's own claim runs, seeds 1 to 20 | GPL v3 or later |
 
-Third-party data keep their own licenses. The other sources are Papac, L. et al. (2021), *Science Advances* 7: eabi6941 ([doi:10.1126/sciadv.abi6941](https://doi.org/10.1126/sciadv.abi6941)); Nørtoft, M. (2022), *Journal of Computer Applications in Archaeology* 5: 123-139 ([doi:10.5334/jcaa.86](https://doi.org/10.5334/jcaa.86)); and Olalde, I. et al. (2026), *Nature* 652: 938-946 ([doi:10.1038/s41586-026-10111-8](https://doi.org/10.1038/s41586-026-10111-8)). The full list is in the Info.
+Third-party data keep their own licenses. The other sources are:
+
+- Papac, L. et al. (2021). Dynamic changes in genomic and social structures in third millennium BCE central Europe. *Science Advances* 7: eabi6941. [doi:10.1126/sciadv.abi6941](https://doi.org/10.1126/sciadv.abi6941)
+
+- Nørtoft, M. (2022). A new framework for quantifying prehistoric grave wealth. *Journal of Computer Applications in Archaeology* 5: 123-139. [doi:10.5334/jcaa.86](https://doi.org/10.5334/jcaa.86)
+
+- Olalde, I. et al. (2026). Lasting Lower Rhine-Meuse forager ancestry shaped Bell Beaker expansion. *Nature* 652: 938-946. [doi:10.1038/s41586-026-10111-8](https://doi.org/10.1038/s41586-026-10111-8)
+
+The full list is in the Info and in the References.
 
 ## References
 
@@ -97,7 +105,9 @@ Third-party data keep their own licenses. The other sources are Papac, L. et al.
 Tuoti, T. (2026). Corded Ware Households, Graves and Patrilines (version 1.0.0) [NetLogo model]. GitHub: https://github.com/well-noted/corded-ware-abm.
 ```
 
-Please also cite Nørtoft and Rohrlach (2026), the paper the model is built on.
+Please also cite the paper the model is built on:
+
+Nørtoft, M. and Rohrlach, A.B. (2026). Cooperation and Competition: Changes in Wealth, Power, and Patrilines in the Czech Corded Ware Culture. *Journal of Neolithic Archaeology* 28: 215-263. [doi:10.12766/jna.2026.7](https://doi.org/10.12766/jna.2026.7)
 
 ## License
 
