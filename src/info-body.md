@@ -176,6 +176,8 @@ Some of the model's tests failed. Those failures are part of what it shows:
 
 ## EXTENDING THE MODEL
 
+<sup>This model can be extended in several ways; three directions are listed below.</sup>
+
 - Moravia, as a second region with its own phases.
 
 - Real terrain around the cemeteries instead of the abstract basin.
