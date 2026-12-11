@@ -1896,7 +1896,7 @@ The data keep their own licenses: the Zenodo grave table and the values read fro
         <enumeratedValueSet variable="genomes-per-phase"><value value="11"></value></enumeratedValueSet>
         <enumeratedValueSet variable="sample-like-paper?"><value value="false"></value></enumeratedValueSet>
         <enumeratedValueSet variable="weights-from-all-graves?"><value value="false"></value></enumeratedValueSet>
-        <steppedValueSet variable="seed" first="1" step="1" last="1"></steppedValueSet>
+        <enumeratedValueSet variable="seed"><value value="1"></value></enumeratedValueSet>
       </constants>
     </experiment>
   </experiments>
