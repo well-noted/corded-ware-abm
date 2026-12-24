@@ -1,5 +1,5 @@
 description = "One row per run of the claim experiments: 20 seeds each of takeover, out-migration, drift and takeover with adorn-daughters? on (80 rows). Values are the run-end summaries the model reports; the model was not re-run to make this file."
-source = "The model's own BehaviorSpace tables research/corded-ware/runs/claims/claims-*.csv (NetLogo 7.0.4, seeds 1 to 20, default settings, run 2026-11-15), unpacked into one column per value by analysis/tools/make_analysis_data.py."
+source = "The model's own BehaviorSpace tables (experiments claims-takeover, claims-out-migration, claims-drift and claims-takeover-adorn; NetLogo 7.0.4, seeds 1 to 20, default settings, run 2026-12-24), unpacked into one column per value by analysis/tools/make_analysis_data.py."
 license = "GPL-3.0-or-later (the model's license; see LICENSE)"
 format = "csv"
 error = "None: saved model output, not measured or digitized. The same seed gives the same numbers on every run."

@@ -32,15 +32,15 @@ It is built on Nørtoft, M. and Rohrlach, A.B. (2026). Cooperation and Competiti
 
 Each statement comes from 20 seeded runs of each mechanism at the default settings (Info tab, "What was found" and "What the model can't tell you").
 
-- Under `takeover`, R1a-M417 holds at least 90 % of the men by 2475 BCE in 13 runs of 20; under `out-migration`, in all 20.
+- Under `takeover`, R1a-M417 holds at least 90 % of the men by 2475 BCE in 11 runs of 20 (in 7 it held less than half); under `out-migration`, in all 20.
 
-- Under `drift` it never reached 90 % (median 19 %).
+- Under `drift` it never reached 90 % (median 20 %).
 
-- Under `out-migration` the early lines' graves thin out before R1a-M417 arrives (from about 80 men's graves per 25 years to about 28); under `takeover` and `drift` they keep growing until the newcomers come.
+- Under `out-migration` the early lines' graves thin out before R1a-M417 arrives (from about 71 men's graves per 25 years to about 23); under `takeover` and `drift` they keep growing until the newcomers come.
 
 - Mean adult grave wealth rises from early to middle to late in 17 to 20 runs of 20, as in the paper.
 
-- Richer R1a-M417 graves don't prove a takeover: the middle phase's R1a-M417 men's graves were clearly richer in 15 out-migration runs of 20, but in only 7 takeover runs.
+- Richer R1a-M417 graves don't prove a takeover: the middle phase's R1a-M417 men's graves were clearly richer in 10 out-migration runs of 20, but in only 4 takeover runs.
 
 ## Run it
 

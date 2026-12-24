@@ -83,7 +83,7 @@ runs.groupby("mechanism").size().rename("runs").to_frame()
 md(r"""
 ## 1. Two very different stories end the same way
 
-**Claim.** Under takeover, R1a-M417 holds at least 90 % of the men by 2475 BCE in 13 runs of 20; under out-migration, in all 20.
+**Claim.** Under takeover, R1a-M417 holds at least 90 % of the men by 2475 BCE in 11 runs of 20; under out-migration, in all 20.
 """)
 
 code(r"""
@@ -93,7 +93,7 @@ for m in MECH:
     rows.append({"mechanism": m, "runs with at least 90 %": int((s >= 0.9).sum()), "median share": round(s.median(), 3),
                  "lowest": round(s.min(), 3), "highest": round(s.max(), 3)})
 share_table = pd.DataFrame(rows).set_index("mechanism")
-check("takeover: runs with R1a-M417 >= 90 % of men at 2475 BCE", 13, share_table.loc["takeover", "runs with at least 90 %"])
+check("takeover: runs with R1a-M417 >= 90 % of men at 2475 BCE", 11, share_table.loc["takeover", "runs with at least 90 %"])
 check("out-migration: runs with R1a-M417 >= 90 % of men at 2475 BCE", 20, share_table.loc["out-migration", "runs with at least 90 %"])
 
 fig, ax = plt.subplots(figsize=(7, 3.2))
@@ -111,13 +111,13 @@ share_table
 """)
 
 md(r"""
-Takeover and out-migration both end with R1a-M417 almost alone in most runs, though takeover misses the mark in 7 of 20. From the share of the men alone the two stories look alike.
+Takeover and out-migration both end with R1a-M417 almost alone in most runs, though takeover misses the mark in 9 of 20, and in 7 of those R1a-M417 holds less than half the men. From the share of the men alone the two stories look alike.
 """)
 
 md(r"""
 ## 2. Drift alone almost never does it
 
-**Claim.** Under drift R1a-M417 never reached 90 % (median 19 %), which matches Papac et al.'s finding that chance in a closed population cannot explain the narrowing.
+**Claim.** Under drift R1a-M417 never reached 90 % (median 20 %), which matches Papac et al.'s finding that chance in a closed population cannot explain the narrowing.
 """)
 
 code(r"""
@@ -125,7 +125,7 @@ d = by["drift"]["m417_share_2475"]
 drift_summary = pd.DataFrame({"runs with at least 90 %": [int((d >= 0.9).sum())], "median share": [round(d.median(), 3)],
                               "highest share in any run": [round(d.max(), 3)]}, index=["drift"])
 check("drift: runs with R1a-M417 >= 90 % of men", 0, int((d >= 0.9).sum()))
-check("drift: median R1a-M417 share of men, percent", 19, 100 * d.median(), 0.5)
+check("drift: median R1a-M417 share of men, percent", 20, 100 * d.median(), 0.5)
 
 fig, ax = plt.subplots(figsize=(7, 3.0))
 for m in MECH:
@@ -146,7 +146,7 @@ The drift curve climbs at low shares and stops well short of 0.9. In this model 
 md(r"""
 ## 3. The order of decline is the clearest difference
 
-**Claim.** Under out-migration the early lines' graves thin out before R1a-M417 arrives, from about 80 men's graves per 25 years to about 28. Under takeover and drift they keep growing until the newcomers come.
+**Claim.** Under out-migration the early lines' graves thin out before R1a-M417 arrives, from about 71 men's graves per 25 years to about 23. Under takeover and drift they keep growing until the newcomers come.
 """)
 
 code(r"""
@@ -156,8 +156,8 @@ for m in MECH:
     rows.append({"mechanism": m, "median 2850-2800 BCE": a.median(), "median 2750-2725 BCE": b.median(),
                  "runs where it fell by 30 % or more": int(((a > 0) & (b <= 0.7 * a)).sum())})
 decline = pd.DataFrame(rows).set_index("mechanism")
-check("out-migration: early lines' men's graves per 25 years, 2850-2800 BCE (about 80)", 80, decline.loc["out-migration", "median 2850-2800 BCE"], 1.0)
-check("out-migration: early lines' men's graves per 25 years, 2750-2725 BCE (about 28)", 28, decline.loc["out-migration", "median 2750-2725 BCE"], 1.0)
+check("out-migration: early lines' men's graves per 25 years, 2850-2800 BCE (about 71)", 71, decline.loc["out-migration", "median 2850-2800 BCE"], 1.0)
+check("out-migration: early lines' men's graves per 25 years, 2750-2725 BCE (about 23)", 23, decline.loc["out-migration", "median 2750-2725 BCE"], 1.0)
 check("takeover: early lines' graves keep growing (median later > earlier)", True,
       bool(decline.loc["takeover", "median 2750-2725 BCE"] > decline.loc["takeover", "median 2850-2800 BCE"]))
 check("drift: early lines' graves keep growing (median later > earlier)", True,
@@ -227,7 +227,7 @@ rel.round(2)
 md(r"""
 ## 5. Richer R1a-M417 graves do not prove a takeover
 
-**Claim.** The middle phase's R1a-M417 men's graves were clearly richer than the others' (rank-biserial correlation 0.3 or more) in 15 out-migration runs of 20, but in only 7 takeover runs.
+**Claim.** The middle phase's R1a-M417 men's graves were clearly richer than the others' (rank-biserial correlation 0.3 or more) in 10 out-migration runs of 20, but in only 4 takeover runs.
 """)
 
 code(r"""
@@ -236,8 +236,8 @@ for m in MECH:
     r = by[m]["lineage_wealth_rbc"]
     rows.append({"mechanism": m, "runs with correlation of 0.3 or more": int((r >= 0.3).sum()), "median correlation": round(r.median(), 2)})
 rbc_table = pd.DataFrame(rows).set_index("mechanism")
-check("out-migration: runs with R1a-M417 men's middle-phase graves clearly richer (correlation >= 0.3)", 15, rbc_table.loc["out-migration", "runs with correlation of 0.3 or more"])
-check("takeover: runs with R1a-M417 men's middle-phase graves clearly richer (correlation >= 0.3)", 7, rbc_table.loc["takeover", "runs with correlation of 0.3 or more"])
+check("out-migration: runs with R1a-M417 men's middle-phase graves clearly richer (correlation >= 0.3)", 10, rbc_table.loc["out-migration", "runs with correlation of 0.3 or more"])
+check("takeover: runs with R1a-M417 men's middle-phase graves clearly richer (correlation >= 0.3)", 4, rbc_table.loc["takeover", "runs with correlation of 0.3 or more"])
 
 fig, ax = plt.subplots(figsize=(7, 3.2))
 rng = np.random.default_rng(2)
@@ -259,7 +259,7 @@ The link between lineage and wealth is stronger under out-migration than under t
 md(r"""
 ## 6. A "selection" estimate cannot tell them apart either
 
-**Claim.** Counting sons per man the way a closed-population model does, R1a-M417 men raised about 29 % more sons under out-migration and about 3 % more under takeover. Papac et al.'s interval is 4.12 % to 44.42 %, and their estimate of about 16 % fits the out-migration runs better.
+**Claim.** Counting sons per man the way a closed-population model does, R1a-M417 men raised about 35 % more sons under out-migration and about 2 % more under takeover. Papac et al.'s interval is 4.12 % to 44.42 %, and their estimate of about 16 % lies between the two mechanisms' medians.
 """)
 
 code(r"""
@@ -270,10 +270,12 @@ for m in MECH:
     rows.append({"mechanism": m, "median advantage": round(a.median(), 3), "lowest": round(a.min(), 3), "highest": round(a.max(), 3),
                  "runs inside the interval": int(((a >= LO) & (a <= HI)).sum())})
 adv_table = pd.DataFrame(rows).set_index("mechanism")
-check("out-migration: median extra sons of R1a-M417 men, percent (about 29)", 29, 100 * adv_table.loc["out-migration", "median advantage"], 0.5)
-check("takeover: median extra sons of R1a-M417 men, percent (about 3)", 3, 100 * adv_table.loc["takeover", "median advantage"], 0.5)
-check("out-migration median is closer than takeover's to Papac et al.'s 16 % estimate", True,
-      bool(abs(adv_table.loc["out-migration", "median advantage"] - 0.16) < abs(adv_table.loc["takeover", "median advantage"] - 0.16)))
+check("out-migration: median extra sons of R1a-M417 men, percent (about 35)", 35, 100 * adv_table.loc["out-migration", "median advantage"], 0.5)
+check("takeover: median extra sons of R1a-M417 men, percent (about 2)", 2, 100 * adv_table.loc["takeover", "median advantage"], 0.5)
+check("Papac et al.'s 16 % estimate lies between the two mechanisms' medians", True,
+      bool(adv_table.loc["takeover", "median advantage"] < 0.16 < adv_table.loc["out-migration", "median advantage"]))
+check("out-migration: runs inside Papac et al.'s interval", 12, int(adv_table.loc["out-migration", "runs inside the interval"]))
+check("takeover: runs inside Papac et al.'s interval", 7, int(adv_table.loc["takeover", "runs inside the interval"]))
 
 fig, ax = plt.subplots(figsize=(7, 3.2))
 rng = np.random.default_rng(3)
@@ -291,13 +293,13 @@ adv_table
 """)
 
 md(r"""
-The 16 % estimate is quoted from Papac et al. (2021); it is not in a shipped data file, so it is not recomputed here. The band is the interval the model used as its pass mark. Under out-migration nobody has an advantage, yet newcomers on emptied land raise more sons and the estimate falls in the paper's interval; under takeover, where one line has an advantage, it mostly does not.
+The 16 % estimate is quoted from Papac et al. (2021); it is not in a shipped data file, so it is not recomputed here. The band is the interval the model used as its pass mark. Under out-migration nobody has an advantage, yet newcomers on emptied land raise more sons, and 12 runs of 20 fall in the paper's interval; under takeover, where one line has an advantage, it mostly does not.
 """)
 
 md(r"""
 ## 7. Small samples cannot see much
 
-**Claim.** Six middle-phase men's graves showed the lineage-wealth link in only 6 takeover runs of 20. Early samples of 11 men held 0 to 3 R1a-M417 under takeover and 1 to 8 under out-migration; Papac et al. found 3.
+**Claim.** Six middle-phase men's graves showed the lineage-wealth link in only 6 takeover runs of 20. Early samples of 11 men held 0 to 5 R1a-M417 under takeover and 1 to 7 under out-migration; Papac et al. found 3.
 """)
 
 code(r"""
@@ -368,7 +370,7 @@ trace.round(3)
 """)
 
 md(r"""
-In 9 of the 12 measure-and-phase cells the two mechanisms differ by more than one SD; the middle-phase mean and the late non-adults' absolute Gini are among them. The model's graves do carry some trace of how the lines narrowed; whether that survives the paper's sample sizes is a separate question this notebook does not answer.
+In 7 of the 12 measure-and-phase cells the two mechanisms differ by more than one SD; the middle-phase mean and the late non-adults' absolute Gini are among them. The model's graves do carry some trace of how the lines narrowed; whether that survives the paper's sample sizes is a separate question this notebook does not answer.
 """)
 
 md(r"""
@@ -401,7 +403,7 @@ abs_rel.round(2)
 """)
 
 md(r"""
-In the paper the absolute Gini rises by about a third between the early and middle phases. The model's median stays about flat or falls in every mechanism (0.91 to 1.02 of the early value): the six-measure Gini is small (0.12 to 0.16) and falls as fast as the mean rises.
+In the paper the absolute Gini rises by about a third between the early and middle phases. The model's median stays about flat or falls in every mechanism (0.92 to 0.97 of the early value): the six-measure Gini is small (0.12 to 0.15) and falls as fast as the mean rises.
 
 The ages of the buried, in percent, as a model median against the paper's Figure 10:
 """)
@@ -431,9 +433,9 @@ age_table.round(1)
 """)
 
 md(r"""
-The model's age shares barely change between phases, and far too many juveniles die in it (22 to 26 % against 8 to 12 % in the paper), so the middle-phase peak of young adults does not appear.
+The model's age shares barely change between phases, and far too many juveniles die in it (17 to 23 % against 8 to 12 % in the paper), so the middle-phase peak of young adults does not appear.
 
-The last pattern is the effect of investing in daughters (`adorn-daughters?`). With it on, a girl has the richest late child grave in 20 runs of 20, but also in 14 of 20 with it off, because girls' ornaments come in many pieces.
+The last pattern is the effect of investing in daughters (`adorn-daughters?`). With it on, a girl has the richest late child grave in 20 runs of 20, but also in 20 of 20 with it off, because girls' ornaments come in many pieces.
 """)
 
 code(r"""
@@ -442,7 +444,7 @@ girls = pd.DataFrame({"runs of 20 where the richest late child grave is a girl's
                       "median late non-adults' absolute Gini": [on.late_cabs.median(), off.late_cabs.median()]},
                      index=["adorn-daughters? on", "adorn-daughters? off"])
 check("takeover, adorn-daughters? on: runs where the richest late child grave is a girl's", 20, int(girls.iloc[0, 0]))
-check("takeover, adorn-daughters? off: runs where the richest late child grave is a girl's", 14, int(girls.iloc[1, 0]))
+check("takeover, adorn-daughters? off: runs where the richest late child grave is a girl's", 20, int(girls.iloc[1, 0]))
 girls.round(2)
 """)
 

@@ -97,7 +97,7 @@ COLOR_KEY = (
     "| orange, yellow or pink house | a household of an early family line (R1b-L151, Q1b or I2) |\n"
     "| blue house | a household of the R1a-M417 line |\n"
     "| tan square with a letter | a cemetery (A is the excavated one) |\n"
-    "| dim gray square | an abandoned house site |\n"
+    "| dark square | an abandoned house site |\n"
     "| gray-green ground | pasture; the lighter, the richer |\n"
     "| thin cream line | an alliance between two households |\n"
     "| thick bright cyan line | an alliance made this year |\n\n"
@@ -327,8 +327,9 @@ def experiment(name, seeds, metrics=METRICS, ticks=600, setup="setup", go="go", 
         f'    <experiment name="{name}" repetitions="1" sequentialRunOrder="true" runMetricsEveryStep="false" '
         f'timeLimit="{ticks}">\n      <setup>{escape(setup)}</setup>\n      <go>{escape(go)}</go>\n'
         f"      <metrics>\n{ms}\n      </metrics>\n      <constants>\n{cs}\n"
-        f'        <steppedValueSet variable="seed" first="{seeds[0]}" step="1" last="{seeds[1]}"></steppedValueSet>\n'
-        "      </constants>\n    </experiment>"
+        + (f'        <enumeratedValueSet variable="seed"><value value="{seeds[0]}"></value></enumeratedValueSet>\n' if seeds[0] == seeds[1] else
+           f'        <steppedValueSet variable="seed" first="{seeds[0]}" step="1" last="{seeds[1]}"></steppedValueSet>\n')
+        + "      </constants>\n    </experiment>"
     )
 
 
