@@ -2,13 +2,13 @@
 
 Model: `corded-ware.nlogox` (NetLogo 7.0.4), version 1.0.0, revision 1 (tag `v1.0.0-rev1`). Author: Thomas Tuoti.
 
-The model description follows the full level of OMF's ODD protocol, a standard format or lingua franca for describing models (doi:<TBD>; <publication announcing OMF's ODD protocol: TBD>). The standard is still a draft.
+The model description follows the full level of OMF's ODD protocol, a standard format or lingua franca for describing models (doi:[TBD]; <publication announcing OMF's ODD protocol: TBD>). The standard is still a draft.
 
 Contents: Summary ODD; 1. Purpose and patterns; 2. Entities, state variables, and scales; 3. Process overview and scheduling; 4. Design concepts; 5. Initialization; 6. Input data; 7. Submodels.
 
 ## Summary ODD
 
-A complete, detailed model description, following OMF's ODD (Overview, Design concepts, Details) protocol (Reference: <TBD>), is given at https://github.com/well-noted/corded-ware-abm/blob/main/ODD.md (this file).
+A complete, detailed model description, following OMF's ODD (Overview, Design concepts, Details) protocol (Reference: [TBD]), is given at https://github.com/well-noted/corded-ware-abm/blob/main/ODD.md (this file).
 
 The basic idea underlying the model is that family lines passed from father to son can narrow to one for different reasons, and that the graves of the dead record only part of what happened. Households herd, marry, have children, compete, and bury their dead with goods.
 
