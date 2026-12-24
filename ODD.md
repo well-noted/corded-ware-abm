@@ -2,13 +2,13 @@
 
 Model: `corded-ware.nlogox` (NetLogo 7.0.4), version 1.0.0, revision 1 (tag `v1.0.0-rev1`). Author: Thomas Tuoti.
 
-The model description follows the full level of OMF's ODD protocol, a standard format or lingua franca for describing models (doi:[TBD]; <publication announcing OMF's ODD protocol: TBD>). The standard is still a draft.
+The model description follows the full level of OMF's ODD protocol, a standard format or lingua franca for describing models (the standard is a draft dated 1 November 2026 with no DOI yet; it builds on the ODD protocol of Grimm et al. 2020).
 
 Contents: Summary ODD; 1. Purpose and patterns; 2. Entities, state variables, and scales; 3. Process overview and scheduling; 4. Design concepts; 5. Initialization; 6. Input data; 7. Submodels.
 
 ## Summary ODD
 
-A complete, detailed model description, following OMF's ODD (Overview, Design concepts, Details) protocol (Reference: [TBD]), is given at https://github.com/well-noted/corded-ware-abm/blob/main/ODD.md (this file).
+A complete, detailed model description, following OMF's ODD (Overview, Design concepts, Details) protocol (Reference: Grimm et al. 2020; the OMF draft has no DOI yet), is given at https://github.com/well-noted/corded-ware-abm/blob/main/ODD.md (this file).
 
 The basic idea underlying the model is that family lines passed from father to son can narrow to one for different reasons, and that the graves of the dead record only part of what happened. Households herd, marry, have children, compete, and bury their dead with goods.
 
@@ -454,6 +454,8 @@ The `fixture` experiment prints the index values for the test table; `analysis/t
 - **Richest late child:** whether the highest `material5` among late graves of ages 1 to 19 is a girl's.
 
 ## References
+
+- Grimm, V., Railsback, S. F., Vincenot, C. E., et al. (2020). The ODD protocol for describing agent-based and other simulation models: A second update to improve clarity, replication, and structural realism. *Journal of Artificial Societies and Social Simulation* 23(2): 7. doi:10.18564/jasss.4259
 
 - Grave data and method: Nørtoft, M. and Rohrlach, A.B. (2026). Cooperation and Competition: Changes in Wealth, Power, and Patrilines in the Czech Corded Ware Culture. *Journal of Neolithic Archaeology* 28: 215-263. doi:10.12766/jna.2026.7. Page numbers above refer to this article.
 

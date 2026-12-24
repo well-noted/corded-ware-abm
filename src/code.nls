@@ -87,7 +87,7 @@ globals [
   ; list per closed phase. obs-age-shares: percent of that phase's graves aged 0-9, 10-19, 20-39, 40+.
   obs-households obs-people obs-men obs-lines obs-m417-share obs-graves obs-clade-shares obs-phase
   obs-adult-gini obs-adult-abs obs-adult-mean phase-results obs-age-shares
-  ; K12 and K8 tallies
+  ; tallies for the reproductive advantage, and one unused list
   ; sons-15: [R1a-M417 others] counts of males reaching age 15; men-exposure: [R1a-M417 others] man-years lived
   ; at ages 20-44; both counted only while year is 2725 to 2476 BCE (see reproductive-advantage).
   ; early-line-graves: set to an empty list at setup and not used afterwards.
@@ -703,7 +703,6 @@ to arrive
   ; newcomers settle on free land even when the basin counts as full (the best they can find)
   let site max-one-of patches with [ free-land? ] [ pasture ]
   if site = nobody [ stop ]
-  if site = nobody [ stop ]
   let amb ifelse-value narrowing-mechanism = "takeover" or narrowing-mechanism = "mixed" [ 1 + used-ambition-advantage ] [ 1 ]
   ; they come as an established group: the herd and renown of an average household here
   let hs sort households
@@ -1009,7 +1008,7 @@ to-report gini-stats [ xs ]
   report (list g mu (g * mu))
 end
 
-;; ---------------------------------------------------------------- the fixture test (claim K1)
+;; ---------------------------------------------------------------- the fixture test of the grave-wealth index
 
 ;; Reporter. The made-up test graves of data/qw-fixture-graves.csv as index rows: eight type counts (columns 11
 ;; to 18), adults, non-adults, depth (-1 if blank) and meat.
@@ -1020,7 +1019,7 @@ to-report fixture-rows
     ifelse-value item 9 r = "" [ 0 ] [ num item 9 r ]) ] rows
 end
 
-;; Reporter (the `fixture` experiment, claim K1: the index matches the reference script). Scores the test graves
+;; Reporter (the `fixture` experiment: checks that the index matches the reference script). Scores the test graves
 ;; with whole-table weights and reports one flat list: the type weights; per grave TOT+1, prestige, bonus,
 ;; combined, wealth6 and material5; then for adults, then non-adults, the Gini statistics of TOT+1, prestige,
 ;; combined, wealth6 and material5.
@@ -1050,7 +1049,7 @@ to-report ln-probe [ path ]
   report out
 end
 
-;; ---------------------------------------------------------------- export (claim K2)
+;; ---------------------------------------------------------------- export of the graves
 
 ;; Observer (button). Writes the graves and the model's index values to two CSV files named after the seed
 ;; and the mechanism.
@@ -1059,7 +1058,7 @@ to export-graves
   export-graves-to (word tag ".csv") (word tag "-index.csv")
 end
 
-;; Observer. Claim K2 export. Scores all graves, then writes them to `path` in the shared grave-table schema
+;; Observer. The export used to check the index against the reference script. Scores all graves, then writes them to `path` in the shared grave-table schema
 ;; (data/graves.dictionary.toml) and the model's own index values to `index-path`. Existing files are replaced.
 ;; The level-B columns are left blank when index-level is "A". Needs at least one grave.
 to export-graves-to [ path index-path ]
@@ -1199,7 +1198,7 @@ to-report adna-sample [ n ]
   report out
 end
 
-;; Reporter (BehaviorSpace), claim K10: lineage-wealth-rbc on a random sample of up to `n` middle-phase graves of
+;; Reporter (BehaviorSpace): lineage-wealth-rbc on a random sample of up to `n` middle-phase graves of
 ;; men 20 and over (-2 if either group is empty), drawn without touching the main generator.
 to-report small-sample-rbc [ n ]
   compute-index-b graves
@@ -1214,7 +1213,7 @@ to-report small-sample-rbc [ n ]
   report r
 end
 
-;; Reporter (BehaviorSpace), claim K12: males reaching 15 per man-year lived at ages 20-44, R1a-M417 relative to
+;; Reporter (BehaviorSpace): males reaching 15 per man-year lived at ages 20-44, R1a-M417 relative to
 ;; all others, minus 1, over 2725 to 2476 BCE (0 = no difference; -2 if a needed count is zero).
 to-report reproductive-advantage
   if item 0 men-exposure = 0 or item 1 men-exposure = 0 or item 1 sons-15 = 0 [ report -2 ]

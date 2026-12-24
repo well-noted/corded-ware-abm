@@ -1,4 +1,4 @@
-description = "A made-up grave table for testing the grave-wealth index bit for bit (claim K1). Not real graves. The same fixture as the shared index definition (index-definition.md, section 5)."
+description = "A made-up grave table for testing the grave-wealth index bit for bit. Not real graves."
 source = "Constructed for the shared index definition (2026-11-15)."
 license = "CC0 1.0"
 format = "csv"
