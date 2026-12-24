@@ -4,6 +4,8 @@
 
 - Fixed: the first-year death rate (0.15) never applied, because a person's age is raised before the death check, so newborns died at 0.05. It now applies. Every result was rerun; numbers changed, and no claim changed from pass to fail or from fail to pass.
 
+- Added `ODD.md`, a full model description following the ODD protocol.
+
 - Every procedure and variable in the code is now commented.
 
 - The Info tab now states the death rates' first-year value, the effect of low renown on children's survival, who can contest whom, and which score the wealth plot uses.

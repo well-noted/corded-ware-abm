@@ -58,6 +58,10 @@ Settings to try first:
 
 The model reads its tables from the `data/` folder next to the model file.
 
+## Model description
+
+[`ODD.md`](ODD.md) describes the model in full, following the ODD (Overview, Design concepts, Details) protocol.
+
 ## Analysis notebook
 
 `analysis/corded-ware-analysis.ipynb` recomputes the numbers in the Info from the shipped claim runs. It opens in Jupyter or in the Notebooks tab of the [Logos app](https://github.com/well-noted/Logos). Its data are in `analysis/data/`, and each file has a `.dictionary.toml` that gives its source and license.

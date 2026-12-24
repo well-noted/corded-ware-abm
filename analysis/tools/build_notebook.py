@@ -42,7 +42,7 @@ All files are in `analysis/data/`; each has a `.dictionary.toml` that gives its 
 
 | File | What it holds | Source and license |
 |---|---|---|
-| `claim-runs.csv` | 80 rows: 20 seeds each of takeover, out-migration, drift and takeover with `adorn-daughters?` on. One column per reported value (lineage shares, graves per 25 years, wealth and inequality by phase, ages of the buried, lineage-wealth correlation, reproductive advantage). | The model's own claim runs (NetLogo 7.0.4, run 2026-11-15); GPL-3.0-or-later |
+| `claim-runs.csv` | 80 rows: 20 seeds each of takeover, out-migration, drift and takeover with `adorn-daughters?` on. One column per reported value (lineage shares, graves per 25 years, wealth and inequality by phase, ages of the buried, lineage-wealth correlation, reproductive advantage). | The model's own claim runs (NetLogo 7.0.4, run 2026-12-24); GPL-3.0-or-later |
 | `nr2026-wealth-summary.csv` | The paper's adult grave wealth by region and phase | Nørtoft and Rohrlach 2026, *Journal of Neolithic Archaeology* 28: 215-263; CC BY 4.0 |
 | `nr2026-fig10-age-shares.csv` | The paper's Figure 10: ages of the buried by phase | Same paper; CC BY 4.0 |
 | `nr2026-fig12-inequality.csv` | The paper's Figure 12: inequality by region and phase | Same paper; CC BY 4.0 |
