@@ -1,16 +1,18 @@
-"""Make analysis/data/claim-runs.csv from the saved claim-run tables (research/corded-ware/runs/claims).
+"""Make analysis/data/claim-runs.csv from the claim-run tables.
 
-    python analysis/tools/make_analysis_data.py
+    python analysis/tools/make_analysis_data.py CLAIMS-DIR
 
-One row per mechanism and seed (80 rows). Reads the four BehaviorSpace tables written by tests/check_claims.py
+One row per mechanism and seed (80 rows). Reads the four BehaviorSpace tables written by the BehaviorSpace experiments claims-takeover,
+claims-out-migration, claims-drift and claims-takeover-adorn (CLAIMS-DIR/<experiment>.csv)
 and keeps only the reported values, unpacked into plain columns. Nothing is re-run.
 """
 import csv
+import sys
 import pathlib
 
 csv.field_size_limit(1 << 30)
 here = pathlib.Path(__file__).resolve().parents[1]
-src = here.parents[2] / "research" / "corded-ware" / "runs" / "claims"
+src = pathlib.Path(sys.argv[1]).resolve()
 EXPS = {"claims-takeover": "takeover", "claims-out-migration": "out-migration",
         "claims-drift": "drift", "claims-takeover-adorn": "takeover-adorn"}
 PH = ["early", "middle", "late"]

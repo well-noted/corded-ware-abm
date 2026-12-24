@@ -1,7 +1,7 @@
 """Build analysis/corded-ware-analysis.ipynb (cells only, no outputs).
 
     python analysis/tools/build_notebook.py
-    python <coordinator tools>/nbrun.py analysis/corded-ware-analysis.ipynb      # runs it and stores the outputs
+    jupyter nbconvert --to notebook --execute --inplace analysis/corded-ware-analysis.ipynb   # stores the outputs
 """
 import pathlib
 

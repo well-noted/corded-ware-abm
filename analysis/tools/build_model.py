@@ -138,7 +138,7 @@ PATCH, HALF_X, HALF_Y = 15, 20, 15
 VIEW_W, VIEW_H = (2 * HALF_X + 1) * PATCH, (2 * HALF_Y + 1) * PATCH
 RIGHT = VIEW_X + VIEW_W + 12
 
-# The color scheme (research/corded-ware/design.md, section 10): one color per settings group.
+# The color scheme: one color per settings group.
 GROUPS = {
     "gray": ["seed", "use-seed?", "index-level", "per-phase-weights?", "genomes-per-phase", "sample-like-paper?"],
     "blue": ["narrowing-mechanism", "takeover-strong?", "arrivals-a", "arrival-years", "emigration-rate", "arrival-rate-b",

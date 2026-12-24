@@ -4,7 +4,7 @@
 
 - nr2026-fig10-age-shares.csv, nr2026-fig12-inequality.csv, nr2026-wealth-summary.csv: values digitized from
   the vector drawing of Nørtoft and Rohrlach 2026 (JNA 28: 215-263), Figs. 10 and 12, and read from its text
-  (pp. 243-245). Typed in here from the digitizing run (research/corded-ware/digitizing.md).
+  (pp. 243-245). Typed in here from the digitizing run.
 - papac2021-y-lineages.csv: Corded Ware men from Papac et al. 2021 with a Y-haplogroup and a date range, from
   the Nørtoft and Rohrlach Zenodo deposit (doi:10.5281/zenodo.23882268, CC BY 4.0): Papac_Yhaplo.csv joined to
   the compiled genome table genomes_Czech.dbf. Needs RAW-DIR, the deposit's extracted folder (default: the

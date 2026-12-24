@@ -1,5 +1,5 @@
 description = "Graves exported by the Corded Ware model (export-graves): one row per simulated grave, in the shared grave-table schema, so the Logos QuantWealth tool or the reference script can score them like real graves. The object types and their order are in grave-good-types.csv."
-source = "Simulated by the Corded Ware model (examples/corded-ware); file name graves-<seed>-<mechanism>.csv. The model's own index values for the same graves are in graves-<seed>-<mechanism>-index.csv."
+source = "Simulated by the Corded Ware model; file name graves-<seed>-<mechanism>.csv. The model's own index values for the same graves are in graves-<seed>-<mechanism>-index.csv."
 license = "CC0 1.0 (model output)"
 format = "csv"
 error = "None: simulated model output, not measured. The same seed gives the same graves on every run."

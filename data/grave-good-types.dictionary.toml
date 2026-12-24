@@ -1,6 +1,6 @@
 description = "The model's grave-good types, in the column order of the exported grave table: what each is made of, when and for whom it can go into a grave, how likely it is, and the two values the six-measure index needs. A model assumption guided by the paper's Table 1 and grave-good descriptions, not data."
-source = "Set for this model (research/corded-ware/design.md, section 4). Phase windows after Nørtoft and Rohrlach 2026, Table 1 (p. 223) and pp. 225, 240, 246-248; sex tendencies after p. 225. skill_hours and travel_hours are round values of the size the QuantWealth reference tables give (Nørtoft 2022, data CC0), not taken from them object by object."
-license = "MIT (part of the model)"
+source = "Set for this model. Phase windows after Nørtoft and Rohrlach 2026, Table 1 (p. 223) and pp. 225, 240, 246-248; sex tendencies after p. 225. skill_hours and travel_hours are round values of the size the QuantWealth reference tables give (Nørtoft 2022, data CC0), not taken from them object by object."
+license = "GPL-3.0-or-later (part of the model; see LICENSE)"
 format = "csv"
 error = "None: a model assumption, not measured data. Values are round numbers of the size the QuantWealth reference tables give."
 
