@@ -3,6 +3,9 @@ message: "If you use this model, please cite it as below."
 type: software
 title: "Corded Ware households, graves and patrilines"
 version: "1.0.0"
+doi: "10.25937/ha6f-hm05"
+date-released: "2026-12-30"
+url: "https://www.comses.net/codebases/324610c8-6a32-4d96-9f02-1e34b9b313a8/releases/1.0.0/"
 authors:
   - family-names: "Tuoti"
     given-names: "Thomas"

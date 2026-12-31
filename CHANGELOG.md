@@ -1,5 +1,9 @@
 # Changelog
 
+## Citation update
+
+- Version 1.0.0 passed CoMSES Net peer review. The citation now gives its DOI, 10.25937/ha6f-hm05.
+
 ## 1.0.0, revision 1 (tag `v1.0.0-rev1`)
 
 - Fixed: the first-year death rate (0.15) never applied, because a person's age is raised before the death check, so newborns died at 0.05. It now applies. Every result was rerun; numbers changed, and no claim changed from pass to fail or from fail to pass.

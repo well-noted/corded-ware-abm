@@ -219,7 +219,9 @@ Some of the model's checks failed. Those failures are part of what it shows:
 
 ## How to cite
 
-Tuoti, T. (2026). *Corded Ware Households, Graves and Patrilines* (version 1.0.0) [NetLogo model]. GitHub: https://github.com/well-noted/corded-ware-abm.
+Thomas Tuoti (2026, December 30). “Corded Ware households, graves and patrilines” (Version 1.0.0). CoMSES Computational Model Library. Retrieved from: [https://doi.org/10.25937/ha6f-hm05](https://doi.org/10.25937/ha6f-hm05)
+
+Peer reviewed by CoMSES Net. Source code: https://github.com/well-noted/corded-ware-abm
 
 Please also cite the paper the model is built on:
 
